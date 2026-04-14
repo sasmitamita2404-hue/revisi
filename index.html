@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Auto Drive</title>
+
+    <!-- Bootstrap CSS ONLINE -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+    <!-- CSS sendiri -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg main-color">
+    <div class="container-fluid">
+        <a class="navbar-brand text-light me-auto" href="#">Auto Drive</a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+            data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+                    <a class="nav-link active text-light " href="index.html">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link text-light" href="produk.html">Produk</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link text-light" href="promo.html">Promo</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link text-light" href="keranjang.html">
+                        <i class="bi bi-cart"></i> Keranjang
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- Banner -->
+<div class="container-fluid banner d-flex align-items-center">
+    <div class="container text-center">
+        <h1 class="text-light">Welcome to Auto Drive Showroom</h1>
+        <p class="text-light mb-4">Find your dream Toyota here</p>
+
+        <!-- Input Group -->
+        <div class="row justify-content-center">
+            <div class="col-md-6">
+                <div class="input-group input-group-lg">
+                    <select class="form-control">
+                        <option selected>Choose Car Type</option>
+                        <option>MPV</option>
+                        <option>SUV</option>
+                        <option>Sport</option>
+                        <option>Hybrid</option>
+                    </select>
+                    <button class="btn btn-outline-warning text-light" type="button">
+                        Search
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- PROMO -->
+<div class="container-fluid py-5">
+    <div class="container">
+        <h2 class="text-center mb-4">Promo Special</h2>
+        <h4 class="PROMO" style="text-align:center; ">Dapatkan penawaran terbaik bulan ini</h4>
+
+        <div class="row justify-content-center">
+
+            <!-- ZENIX -->
+            <div class="col-md-3">
+                <div class="card">
+                    <img src="INNOVA-ZENIX-300x178.png" class="card-img-top">
+                    <div class="card-body">
+                        <h5 class="card-title">Innova Zenix</h5>
+                        <p class="card-text">MPV modern dan nyaman untuk keluarga.</p>
+                        <a href="#" class="btn btn-promo">Promo</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- YARIS -->
+            <div class="col-md-3">
+                <div class="card">
+                    <img src="yaris.jfif" class="card-img-top">
+                    <div class="card-body">
+                        <h5 class="card-title">Yaris Cross Hybrid</h5>
+                        <p class="card-text">SUV hybrid irit dan stylish.</p>
+                        <a href="#" class="btn btn-promo">Promo</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- COROLLA -->
+            <div class="col-md-3">
+                <div class="card">
+                    <img src="corolla.jfif" class="card-img-top">
+                    <div class="card-body">
+                        <h5 class="card-title">Corolla Cross Hybrid</h5>
+                        <p class="card-text">Teknologi hybrid terbaru.</p>
+                        <a href="#" class="btn btn-promo">Promo</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+<!--Section pelayanan-->
+<div class="container-fluid py-5 pelayanan">
+    <div class="container">
+        <h2 class="text-center mb-5">Kami Melayani Pembayaran</h2>
+
+        <div class="row justify-content-center text-center">
+
+            <!-- Cash -->
+            <div class="col-sm-6 col-lg-3 mb-4 pelayanan-content">
+                <div class="d-flex justify-content-center mb-3">
+                    <div class="icon-circle rounded-circle d-flex align-items-center justify-content-center border border-2 ">
+                         <i class="bi bi-cash-coin"></i>
+                    </div>
+                </div>
+                <h5>Cash</h5>
+                <p>Bayar Cash & Nikmati Proses Lebih Cepat</p>
+            </div>
+
+            <!-- Transfer -->
+            <div class="col-sm-6 col-lg-3 mb-4 pelayanan-content">
+                <div class="d-flex justify-content-center mb-3">
+                    <div class="icon-circle rounded-circle d-flex align-items-center justify-content-center border border-2 ">
+                        <i class="bi bi-qr-code"></i>
+                    </div>
+                </div>
+                <h5 >Debit</h5>
+                <p>Bayar Mudah Dengan Debit Tanpa Ribet</p>
+            </div>
+
+            <!-- Debit-->
+            <div class="col-sm-6 col-lg-3 mb-4 pelayanan-content">
+                <div class="d-flex justify-content-center mb-3">
+                    <div class="icon-circle rounded-circle d-flex align-items-center justify-content-center border border-2">
+                        <i class="bi bi-credit-card"></i>
+                    </div>
+                </div>
+                <h5>Credit</h5>
+                <p>Cicilan Ringan, Proses Mudah</p>
+            </div>
+
+        </div>
+    </div>
+</div>
+<!-- BEST SELLER -->
+<div class="container-fluid py-5">
+    <div class="container">
+        <h2 class="text-center mb-4">Best Seller</h2>
+        <h4 style="text-align:center;">Mobil paling banyak diminati pelanggan</h4>
+
+        <div class="row justify-content-center">
+
+            <!-- 1 -->
+            <div class="col-md-3">
+                <div class="card">
+                    <img src="ALPHARD.png" class="card-img-top">
+                    <div class="card-body">
+                        <h5 class="card-title">Toyota Alphard</h5>
+                        <p class="card-text">Luxury MPV dengan kenyamanan premium.</p>
+                        <a href="#" class="btn btn-promo">Details</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 2 -->
+            <div class="col-md-3">
+                <div class="card">
+                    <img src="sopro.png" class="card-img-top">
+                    <div class="card-body">
+                        <h5 class="card-title">GR Supra</h5>
+                        <p class="card-text">Sport car dengan performa tinggi.</p>
+                        <a href="#" class="btn btn-promo">Details</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 3 -->
+            <div class="col-md-3">
+                <div class="card">
+                    <img src="landd.jpg" class="card-img-top">
+                    <div class="card-body">
+                        <h5 class="card-title">Land Cruiser 300</h5>
+                        <p class="card-text">SUV tangguh untuk segala medan.</p>
+                        <a href="#" class="btn btn-promo">Details</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 4 -->
+            <div class="col-md-3">
+                <div class="card">
+                    <img src="VELLFIRE.png" class="card-img-top">
+                    <div class="card-body">
+                        <h5 class="card-title">Toyota Vellfire</h5>
+                        <p class="card-text">Mobil dengan desain elegan.</p>
+                        <a href="#" class="btn btn-promo">Details</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+<!-- Tombol -->
+        <div class="btnn text-center mt-3">
+            <button class=" button btn btn-light btn-lg text-light px-4">Lihat Lainnya</button>
+        </div>
+
+    </div>
+</div>
+
+<div class="container-fluid py-5 testimony">
+    <div class="container">
+        <h2 class="text-center mb-2">Apa Kata Customer</h2>
+        <p class="text-center mb-5" style="color:  rgba(2, 0, 0, 0.897); font-size: 0.95rem;">Kepuasan pelanggan adalah prioritas kami</p>
+
+        <div class="row g-4">
+
+            <!-- Card 1 -->
+            <div class="col-sm-6 col-lg-4">
+                <div class="testimony-card">
+                    <div class="quote-icon">"</div>
+                    <h5>Makanannya enak enak</h5>
+                    <div class="author">— Andi Pratama</div>
+                    <div class="stars">
+                        <i class="text-warning bi bi-star-fill"></i><i class="text-warning bi bi-star-fill"></i><i class="text-warning bi bi-star-fill"></i><i class="text-warning bi bi-star-fill"></i><i class="text-warning bi bi-star-fill"></i>
+                    </div>
+                    <p>Proses pembelian mobil sangat mudah dan di jelaskan dengan detail. Saya beli secara cash dan unit langsung siap. Sangat puas!</p>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="col-sm-6 col-lg-4">
+                <div class="testimony-card">
+                    <div class="quote-icon">"</div>
+                    <h5>Proses credit cepat dan mudah</h5>
+                    <div class="author">— Rina Setiawan</div>
+                    <div class="stars">
+                        <i class="text-warning bi bi-star-fill"></i><i class="text-warning bi bi-star-fill"></i><i class="text-warning bi bi-star-fill"></i><i class="text-warning bi bi-star-fill"></i><i class=" text-warning bi bi-star-half"></i>
+                    </div>
+                    <p>Pengajuan credit cukup mudah dan tidak ribet. Hanya menunggu beberapa hari untuk persetujuan, tapi overall sangat memuaskan</p>
+                </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="col-sm-6 col-lg-4">
+                <div class="testimony-card">
+                    <div class="quote-icon">"</div>
+                    <h5>Pembayaran debit praktis dan aman</h5>
+                    <div class="author">— Budi Santoso</div>
+                    <div class="stars">
+                        <i class="text-warning bi bi-star-fill"></i><i class="text-warning bi bi-star-fill"></i><i class="text-warning bi bi-star-fill"></i><i class="text-warning bi bi-star-fill"></i><i class="text-warnig bi bi-star half"></i>
+                    </div>
+                    <p>Saya bayar pakai debit,prosesnya cepat tanpa kendala.Showroom terpecaya dan profesional.</p>
+                </div>
+            </div>
+
+            <!-- Card 4 -->
+            <div class="col-sm-6 col-lg-4">
+                <div class="testimony-card">
+                    <div class="quote-icon">"</div>
+                    <h5>Unit bagus,sesuai foto</h5>
+                    <div class="author">— Dika Ramadhan</div>
+                    <div class="stars">
+                        <i class="text-warning bi bi-star-fill"></i><i class="text-warning bi bi-star-fill"></i><i class="text-warning bi bi-star-fill"></i><i class="text-warning bi bi-star-fill"></i><i class="text-warning bi bi-star-fill"></i>
+                    </div>
+                    <p>Mobil dalam kondisi sangat baik dan bersih.Pelayanan oke,hanya saja antrian agak rame saat itu</p>
+                </div>
+            </div>
+
+            <!-- Card 5 -->
+            <div class="col-sm-6 col-lg-4">
+                <div class="testimony-card">
+                    <div class="quote-icon">"</div>
+                    <h5>Prosesnya cepat dan tidak mengecewakan</h5>
+                    <div class="author">— Sasmita</div>
+                    <div class="stars">
+                        <i class="text-warning bi bi-star-fill"></i><i class="text-warning bi bi-star-fill"></i><i class="text-warning bi bi-star-fill"></i><i class="text-warning bi bi-star-fill"></i><i class="text-warning bi bi-star-half"></i>
+                    </div>
+                    <p>Mulai dari konsultasi sampai pembayaran dilayani dengan baik.Overall puas,recommended!.</p>
+                </div>
+            </div>
+
+            <!-- Card 6 -->
+            <div class="col-sm-6 col-lg-4">
+                <div class="testimony-card">
+                    <div class="quote-icon">"</div>
+                    <h5>Showroom bersih dan nyaman</h5>
+                    <div class="author">— Jonathan</div>
+                    <div class="stars">
+                        <i class="text-warning bi bi-star-fill"></i><i class="text-warning bi bi-star-fill"></i><i class="text-warning bi bi-star-fill"></i><i class="text-warning bi bi-star-fill"></i><i class="text-warning bi bi-star-fill"></i>
+                    </div>
+                    <p>Tempatnya rapih,bersih,dan mobil tertata dengan baik.Jadi lebih nyaman saat meimilih unit.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="container-fluid py-5">
+    <div class="container">
+
+        <h2 class="text-center mb-2">Booking Test Drive</h2>
+        <p class="text-center text-muted mb-5">Jangan sampai kehabisan unit impian anda. Booking sekarang juga!!!</p>
+
+        <div class="row justify-content-center">
+            <div class="col-md-6">
+
+                <div class="mb-3">
+                    <label class="form-label">Nama</label>
+                    <input type="text" class="form-control">
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">No. Kontak</label>
+                    <input type="text" class="form-control">
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">Mobil yang diminati</label>
+                    <input type="text" class="form-control">
+                </div>
+
+                <div class="d-grid">
+                    <button class=" button btn btn-light text-light">Booking</button>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+</div>
+<!-- Subscribe -->
+<div class="container-fluid py-5 footer">
+    <div class="container">
+
+       
+        <h5 class="text-center text-light mb-3">Temui Kami</h5>
+
+        <div class="d-flex justify-content-center mb-5" style="gap: 70px">
+            <a href="https://facebook.com/username" target="_blank" class="social-icon">
+                <i class="bi bi-facebook"></i>
+            </a>
+            <a href="https://instagram.com/username" target="_blank" class="social-icon">
+                <i class="bi bi-instagram"></i>
+            </a>
+            <a href="https://twitter.com/username" target="_blank" class="social-icon">
+                <i class="bi bi-twitter-x"></i>
+            </a>
+            <a href="https://youtube.com/@username" target="_blank" class="social-icon">
+                <i class="bi bi-youtube"></i>
+            </a>
+        </div>
+ 
+        <h5 class="text-center text-light mb-1">Subscribe</h5>
+        <p class="text-center text-light text- mb-3">untuk informasi tentang promo</p>
+
+      <!-- Input Group -->
+        <div class="row justify-content-center">
+            <div class="col-md-6">
+                <div class="input-group input-group-lg">
+                    <select class="form-control">
+                        <option selected>Ketikkan Email</option>
+                    </select>
+                    <button class="btn btn-outline-warning text-light" type="button">
+                        Subscribe
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- SECTION FOOTER -->
+<footer class=" text-light py-4 ">
+    <div class="container">
+
+        <div class="row text-center text-md-start">
+
+            <div class="col-md-4 mb-3 mb-md-0">
+                <h5 class="fw-bold text-dark">Auto Drive</h5>
+                <p class="text-muted small">Showroom terbaik dikota malang.</p>
+            </div>
+
+            <div class="col-md-4 mb-3 mb-md-0">
+                <h6 class="fw-bold text-dark mb-3">Navigasi</h6>
+                <ul class="list-unstyled">
+                    <li><a href="#" class="text-muted text-decoration-none">Home</a></li>
+                    <li><a href="#" class="text-muted text-decoration-none">Produk</a></li>
+                    <li><a href="#" class="text-muted text-decoration-none">Promo</a></li>
+                    <li><a href="#" class="text-muted text-decoration-none">Booking</a></li>
+                </ul>
+            </div>
+            
+            <div class="col-md-4">
+                <h6 class="fw-bold text-dark mb-3">Kontak</h6>
+                <ul class="list-unstyled text-muted small">
+                    <li class="mb-1"><i class="bi bi-geo-alt-fill me-2"></i>Jl.No. 1237, Malang</li>
+                    <li class="mb-1"><i class="bi bi-telephone-fill me-2"></i>+62 812 3456 7890</li>
+                    <li><i class="bi bi-envelope-fill me-2"></i>autodrive@email.com</li>
+                </ul>
+            </div>
+        </div>
+        <hr class="border-secondary mt-4 mb-3">
+        <p class="text-center text-muted small mb-0">
+            &copy; 2026 Auto Drive. All Rights Reserved.
+        </p>
+    </div>
+</footer>
+
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
